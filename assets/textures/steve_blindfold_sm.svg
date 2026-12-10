@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- Minecraft Java 64x64 skin layout -->
+  <!-- Palette -->
+  <!-- skin tones: #b97a57, #a96a4a, #8f573c -->
+  <!-- hair: #2a2320, #1c1714 -->
+  <!-- blindfold: #12161c, #0b0e12 -->
+  <!-- shirt: #2b5fbe, #1e4a97 -->
+  <!-- letters: #d42a2a -->
+  <!-- flames: #ff8c1a, #ffd23f, #e05a00 -->
+
+  <!-- ================= HEAD FRONT (8,8 to 16,16) ================= -->
+  <g>
+    <!-- base face -->
+    <rect x="8" y="8" width="8" height="8" fill="#b97a57"/>
+    <!-- hair top -->
+    <rect x="8" y="8" width="8" height="2" fill="#2a2320"/>
+    <rect x="9" y="7" width="1" height="1" fill="#2a2320"/>
+    <rect x="12" y="7" width="1" height="1" fill="#1c1714"/>
+    <rect x="8" y="10" width="1" height="1" fill="#2a2320"/>
+    <rect x="15" y="10" width="1" height="1" fill="#2a2320"/>
+    <!-- ears shading sides -->
+    <rect x="8" y="11" width="1" height="3" fill="#a96a4a"/>
+    <rect x="15" y="11" width="1" height="3" fill="#a96a4a"/>
+    <!-- blindfold band across eyes -->
+    <rect x="8" y="12" width="8" height="2" fill="#12161c"/>
+    <rect x="8" y="13" width="8" height="1" fill="#0b0e12"/>
+    <!-- blindfold knot tail right -->
+    <rect x="15" y="12" width="1" height="1" fill="#2a3340"/>
+    <!-- mouth + chin shading -->
+    <rect x="11" y="15" width="2" height="1" fill="#8f573c"/>
+    <rect x="9" y="15" width="1" height="1" fill="#a96a4a"/>
+    <rect x="14" y="15" width="1" height="1" fill="#a96a4a"/>
+    <!-- messy hair strands on forehead edge -->
+    <rect x="10" y="10" width="2" height="1" fill="#2a2320"/>
+    <rect x="13" y="10" width="1" height="1" fill="#1c1714"/>
+  </g>
+
+  <!-- ================= HEAD top (8,0) right(0,8) left(16,8) back(24,8) bottom(16,0) -->
+  <g>
+    <!-- top of head hair -->
+    <rect x="8" y="0" width="8" height="8" fill="#2a2320"/>
+    <rect x="10" y="1" width="2" height="1" fill="#1c1714"/>
+    <rect x="13" y="3" width="2" height="1" fill="#1c1714"/>
+    <rect x="8" y="5" width="1" height="2" fill="#3a322c"/>
+    <!-- bottom (neck) skin -->
+    <rect x="16" y="0" width="8" height="8" fill="#a96a4a"/>
+    <!-- right side -->
+    <rect x="0" y="8" width="8" height="8" fill="#a96a4a"/>
+    <rect x="0" y="8" width="8" height="3" fill="#2a2320"/>
+    <rect x="0" y="11" width="8" height="2" fill="#12161c"/>
+    <rect x="0" y="13" width="8" height="1" fill="#0b0e12"/>
+    <!-- left side -->
+    <rect x="16" y="8" width="8" height="8" fill="#b97a57"/>
+    <rect x="16" y="8" width="8" height="3" fill="#2a2320"/>
+    <rect x="16" y="11" width="8" height="2" fill="#12161c"/>
+    <rect x="16" y="13" width="8" height="1" fill="#0b0e12"/>
+    <!-- back of head hair -->
+    <rect x="24" y="8" width="8" height="8" fill="#2a2320"/>
+    <rect x="25" y="10" width="2" height="1" fill="#1c1714"/>
+    <rect x="29" y="12" width="1" height="2" fill="#1c1714"/>
+    <rect x="24" y="14" width="8" height="2" fill="#a96a4a"/>
+    <rect x="24" y="16" width="8" height="0" fill="#a96a4a"/>
+  </g>
+
+  <!-- ================= BODY (16,16 size 8x12) ================= -->
+  <g>
+    <rect x="16" y="16" width="8" height="12" fill="#2b5fbe"/>
+    <!-- shirt collar -->
+    <rect x="19" y="16" width="2" height="1" fill="#1e4a97"/>
+    <!-- letters S and M with pixel flames around them on chest -->
+    <!-- flame left -->
+    <rect x="17" y="18" width="1" height="3" fill="#ff8c1a"/>
+    <rect x="18" y="17" width="1" height="1" fill="#ffd23f"/>
+    <rect x="17" y="21" width="1" height="1" fill="#e05a00"/>
+    <!-- letter S -->
+    <rect x="19" y="18" width="2" height="1" fill="#d42a2a"/>
+    <rect x="19" y="19" width="1" height="1" fill="#d42a2a"/>
+    <rect x="19" y="20" width="2" height="1" fill="#d42a2a"/>
+    <rect x="20" y="21" width="1" height="1" fill="#d42a2a"/>
+    <rect x="19" y="22" width="2" height="1" fill="#d42a2a"/>
+    <!-- flame middle -->
+    <rect x="21" y="19" width="1" height="2" fill="#ff8c1a"/>
+    <rect x="21" y="17" width="1" height="1" fill="#ffd23f"/>
+    <!-- letter M -->
+    <rect x="22" y="18" width="1" height="5" fill="#d42a2a"/>
+    <rect x="25" y="18" width="1" height="5" fill="#d42a2a"/>
+    <rect x="23" y="19" width="1" height="1" fill="#d42a2a"/>
+    <rect x="24" y="20" width="1" height="1" fill="#d42a2a"/>
+    <!-- flame right -->
+    <rect x="26" y="18" width="1" height="2" fill="#ff8c1a"/>
+    <rect x="26" y="21" width="1" height="2" fill="#e05a00"/>
+    <rect x="25" y="16" width="1" height="1" fill="#ffd23f"/>
+    <!-- hem shading -->
+    <rect x="16" y="27" width="8" height="1" fill="#1e4a97"/>
+  </g>
+
+  <!-- ================= ARM RIGHT (40,16 4x12) / ARM LEFT (32,52 4x12) ================= -->
+  <g>
+    <!-- right arm front -->
+    <rect x="40" y="16" width="4" height="12" fill="#b97a57"/>
+    <rect x="40" y="16" width="4" height="3" fill="#2b5fbe"/>
+    <rect x="40" y="19" width="4" height="1" fill="#1e4a97"/>
+    <rect x="40" y="27" width="4" height="1" fill="#a96a4a"/>
+    <!-- right arm side/back extras -->
+    <rect x="44" y="16" width="12" height="12" fill="#a96a4a"/>
+    <rect x="44" y="16" width="12" height="3" fill="#2b5fbe"/>
+    <rect x="44" y="19" width="12" height="1" fill="#1e4a97"/>
+    <!-- left arm (base 32,52) -->
+    <rect x="32" y="52" width="4" height="12" fill="#b97a57"/>
+    <rect x="32" y="52" width="4" height="3" fill="#2b5fbe"/>
+    <rect x="32" y="55" width="4" height="1" fill="#1e4a97"/>
+    <rect x="36" y="52" width="12" height="12" fill="#a96a4a"/>
+    <rect x="36" y="52" width="12" height="3" fill="#2b5fbe"/>
+    <rect x="36" y="55" width="12" height="1" fill="#1e4a97"/>
+  </g>
+
+  <!-- ================= LEGS RIGHT (0,16 4x12) / LEFT (16,52 4x12) ================= -->
+  <g>
+    <rect x="0" y="16" width="16" height="12" fill="#3d3a45"/>
+    <rect x="4" y="16" width="12" height="12" fill="#34313b"/>
+    <rect x="0" y="26" width="16" height="2" fill="#2c2a33"/>
+    <rect x="0" y="28" width="16" height="0" fill="#8f573c"/>
+    <rect x="4" y="28" width="12" height="0" fill="#8f573c"/>
+    <!-- shoes -->
+    <rect x="0" y="27" width="4" height="1" fill="#6b6577"/>
+    <rect x="4" y="27" width="12" height="1" fill="#5e5869"/>
+    <!-- left leg (base 16,52) -->
+    <rect x="16" y="52" width="16" height="12" fill="#3d3a45"/>
+    <rect x="20" y="52" width="12" height="12" fill="#34313b"/>
+    <rect x="16" y="62" width="16" height="2" fill="#2c2a33"/>
+    <rect x="16" y="61" width="4" height="1" fill="#6b6577"/>
+    <rect x="20" y="61" width="12" height="1" fill="#5e5869"/>
+  </g>
+
+  <!-- ================= BODY sides/back (base 16,16 area) ================= -->
+  <g>
+    <rect x="28" y="16" width="4" height="12" fill="#1e4a97"/>
+    <rect x="32" y="16" width="8" height="12" fill="#2b5fbe"/>
+    <rect x="24" y="16" width="4" height="12" fill="#1e4a97"/>
+  </g>
+</svg>
